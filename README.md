@@ -20,13 +20,13 @@ We analyse the RIMA v2 dataset (Italian rap: lyrics features, audio features, ar
 
 | File | What it does | Reads | Writes |
 |---|---|---|---|
-| `DataUnderstandingFINALE.ipynb` | 1. Data understanding: reads the raw CSVs, converts them to Parquet, profiles every table | `raw/` | `data/*.parquet`, `outputs/` |
-| `DataqualityFINALE.ipynb` | 2. Data quality and cleaning: `dq_*` flags, exclusions, `is_usable_q*` columns | `data/` | `pipeline/02_cleaning_rima_clean_v1/` |
-| `Q1_EN.ipynb` | Q1 preprocessing and analysis | `pipeline/02_cleaning_rima_clean_v1/` | `pipeline/03_q1_en/` |
-| `Q2_EN.ipynb` | Q2 preprocessing and analysis | `pipeline/02_cleaning_rima_clean_v1/` | `pipeline/03_q2_en/` |
-| `query3FINALE.ipynb` | Q3 preprocessing, feature selection and analysis | `pipeline/02_cleaning_rima_clean_v1/` | `pipeline/03_features_q3_v2/`, `outputs/` |
-| `Clustering_Q4_EN.ipynb` | Q4 clustering (K-Means vs Bisecting K-Means) | `pipeline/02_cleaning_rima_clean_v1/`, `generi_completati.csv` | (only if missing) `generi_da_completare.csv`, `tuning_k_q4_en.csv` |
-| `classificationFINALE.ipynb` | Q5 classification (Random Forest, MLP) | `pipeline/02_cleaning_rima_clean_v1/`, `data/` | `pipeline/05_classification_q5_v2/`, `outputs/` |
+| `01_DataUnderstandingFINALE.ipynb` | 1. Data understanding: reads the raw CSVs, converts them to Parquet, profiles every table | `raw/` | `data/*.parquet`, `outputs/` |
+| `02_DataqualityFINALE.ipynb` | 2. Data quality and cleaning: `dq_*` flags, exclusions, `is_usable_q*` columns | `data/` | `pipeline/02_cleaning_rima_clean_v1/` |
+| `03_Q1.ipynb` | Q1 preprocessing and analysis | `pipeline/02_cleaning_rima_clean_v1/` | `pipeline/03_q1_en/` |
+| `04_Q2.ipynb` | Q2 preprocessing and analysis | `pipeline/02_cleaning_rima_clean_v1/` | `pipeline/03_q2_en/` |
+| `05_Q3.ipynb` | Q3 preprocessing, feature selection and analysis | `pipeline/02_cleaning_rima_clean_v1/` | `pipeline/03_features_q3_v2/`, `outputs/` |
+| `06_Q4_Clustering.ipynb` | Q4 clustering (K-Means vs Bisecting K-Means) | `pipeline/02_cleaning_rima_clean_v1/`, `generi_completati.csv` | (only if missing) `generi_da_completare.csv`, `tuning_k_q4_en.csv` |
+| `07_Q5_Classification.ipynb` | Q5 classification (Random Forest, MLP) | `pipeline/02_cleaning_rima_clean_v1/`, `data/` | `pipeline/05_classification_q5_v2/`, `outputs/` |
 | `generi_completati.csv` | Genre of the 57 artists without a usable genre, completed by hand (Wikipedia / MusicBrainz); used by Q4 | | |
 | `generi_da_completare.csv` | List of those artists exported by Q4; if present, Q4 skips the MusicBrainz calls | | |
 | `tuning_k_q4_en.csv` | Cached results of the k tuning in Q4 (about 7 minutes); delete it to recompute | | |
