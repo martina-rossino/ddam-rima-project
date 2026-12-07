@@ -1,0 +1,20 @@
+# --- data: not versioned (see README, "Getting the data") ---
+raw/
+data/
+pipeline/
+outputs/
+*.parquet
+*.zip
+
+# --- Jupyter / Python ---
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# --- OS / editors ---
+.DS_Store
+__MACOSX/
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
