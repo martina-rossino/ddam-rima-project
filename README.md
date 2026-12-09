@@ -24,7 +24,7 @@ We analyse the RIMA v2 dataset (Italian rap: lyrics features, audio features, ar
 | `02_DataQuality.ipynb` | 2. Data quality and cleaning: `dq_*` flags, exclusions, `is_usable_q*` columns | `data/` | `pipeline/02_cleaning_rima_clean_v1/` |
 | `03_Q1.ipynb` | Q1 preprocessing and analysis | `pipeline/02_cleaning_rima_clean_v1/` | `pipeline/03_q1_en/` |
 | `04_Q2.ipynb` | Q2 preprocessing and analysis | `pipeline/02_cleaning_rima_clean_v1/` | `pipeline/03_q2_en/` |
-| `05_Q3.ipynb` | Q3 preprocessing, feature selection and analysis | `pipeline/02_cleaning_rima_clean_v1/` | `pipeline/03_features_q3_v2/`, `outputs/` |
+| `05_Q3.ipynb` | Q3 preprocessing, feature selection and analysis | `pipeline/02_cleaning_rima_clean_v1/` | `pipeline/03_features_q3_v5/`, `outputs/` |
 | `06_Q4_Clustering.ipynb` | Q4 clustering (K-Means vs Bisecting K-Means) | `pipeline/02_cleaning_rima_clean_v1/`, `generi_completati.csv` | (only if missing) `generi_da_completare.csv`, `tuning_k_q4_en.csv` |
 | `07_Q5_Classification.ipynb` | Q5 classification (Random Forest, MLP) | `pipeline/02_cleaning_rima_clean_v1/`, `data/` | `pipeline/05_classification_q5_v2/`, `outputs/` |
 | `generi_completati.csv` | Genre of the 57 artists without a usable genre; 43 completed by hand (Wikipedia / MusicBrainz); used by Q4| | |
@@ -94,7 +94,7 @@ Then run the notebooks in this order, each one with *Restart kernel and run all*
 2. `02_DataQuality.ipynb` → creates `pipeline/02_cleaning_rima_clean_v1/` (input of all the following notebooks)
 3. `03_Q1.ipynb`, `04_Q2.ipynb`, `05_Q3.ipynb`, `06_Q4_Clustering.ipynb`, `07_Q5_Classification.ipynb`: they are independent of each other and can run in any order.
 
-**Re-running.** `02_DataQuality` and `05_Q3` never overwrite their outputs (`mode("errorifexists")`), on purpose: a new cleaning goes to a new versioned folder. To run them a second time, delete their output folder first (`pipeline/02_cleaning_rima_clean_v1/`, `pipeline/03_features_q3_v2/`) or change `OUTPUT_VERSION`.
+**Re-running.** `02_DataQuality` and `05_Q3` never overwrite their outputs (`mode("errorifexists")`), on purpose: a new cleaning goes to a new versioned folder. To run them a second time, delete their output folder first (`pipeline/02_cleaning_rima_clean_v1/`, `pipeline/03_features_q3_v5/`) or change `OUTPUT_VERSION`.
 
 Optional environment variable: `DDAM_SPARK_MASTER` (default `local[2]` in the notebooks that use it) to give Spark more cores, e.g. `local[*]`.
 
