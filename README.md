@@ -3,6 +3,7 @@
 Distributed Data Analysis and Mining, University of Pisa, A.Y. 2026/27.
 
 **Group 7:** Martina Rossino, Sofia Gori
+**Report:** [`report/DDAM_report_Gori_Rossino.pdf`](report/DDAM_report_Gori_Rossino.pdf)
 
 We analyse the RIMA v2 dataset (Italian rap: lyrics features, audio features, artists, albums and the collaboration network) with **PySpark**, run in local mode (`local[*]` or `local[2]`, see below). Every notebook comments on its choices as if the data were on a cluster: partitioning, shuffles, caching, broadcast joins. Wherever a small aggregated result is moved to pandas/matplotlib (`toPandas()`, only for tables and plots), the notebook says so.
 
@@ -102,4 +103,3 @@ Optional environment variable: `DDAM_SPARK_MASTER` (default `local[2]` in the no
 
 Generative AI (Claude, Anthropic) was used to support coding (debugging, explaining Spark functions, suggesting more efficient implementations) and to revise the English text of the report. The research questions, the analytical strategy and all methodological decisions are ours.
 
-**Report:** [`report/DDAM_report_Gori_Rossino.pdf`](report/DDAM_report_Gori_Rossino.pdf)
