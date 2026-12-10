@@ -101,3 +101,5 @@ Optional environment variable: `DDAM_SPARK_MASTER` (default `local[2]` in the no
 ## Use of generative AI
 
 Generative AI (Claude, Anthropic) was used to support coding (debugging, explaining Spark functions, suggesting more efficient implementations) and to revise the English text of the report. The research questions, the analytical strategy and all methodological decisions are ours.
+
+**Report:** [`report/DDAM_report_Gori_Rossino.pdf`](report/DDAM_report_Gori_Rossino.pdf)
